@@ -10,8 +10,8 @@ COPY . .
 # packages install
 RUN npm i
 
-# tests
-RUN npm run test
+# tests (unit tests only during image build; integration tests require live MongoDB)
+RUN npx jest tests/unit --watchAll=false
 
 # Stage 2
 FROM node:21-slim
