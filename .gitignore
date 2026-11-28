@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Local environment overrides (keep Docker & sample templates)
+.env
+.env.local
+!.env.docker
+!.env.sample
+
+# Terraform state & providers
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
